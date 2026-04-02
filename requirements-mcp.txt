@@ -1,0 +1,11 @@
+# FastMCP Server 依赖项
+# 用于创建 MCP (Model Context Protocol) 服务器
+
+# FastMCP 框架 - v2.14
+fastmcp>=2.14.0
+
+# HTTP 客户端 - 与 FastAPI 后端通信
+aiohttp>=3.9.0
+
+# 环境变量管理
+python-dotenv>=1.0.0

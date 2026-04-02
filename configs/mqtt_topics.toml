@@ -1,0 +1,25 @@
+[street_lamp]
+publish = "network/light"
+
+[rgb_light]
+publish = "network/rgb_light"
+
+[traffic_lights]
+publish = "network/traffic_set"
+subscribe = "network/traffic_info"
+
+[temperature]
+subscribe = "network/temp_info"
+
+[humidity]
+subscribe = "network/humi_info"
+
+[car_pos]
+subscribe = "ai/server/yolo/car"
+
+[finger_pos]
+subscribe = "ai/server/yolo/finger"
+
+[road_traffic_info]
+publish = "ai/client/traffic_info"
+
